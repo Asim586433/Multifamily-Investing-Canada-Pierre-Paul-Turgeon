@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multifamily Investing Canada – Pierre-Paul Turgeon</title>
+  <!-- Google Fonts Inter + Font Awesome 6 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', sans-serif; color: #2C3E50; background: #fff; line-height: 1.5; }
+    h1, h2, h3, h4 { font-weight: 700; color: #0A1F44; }
+    h2 { font-size: 2.2rem; margin-bottom: 1.5rem; }
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 2rem; }
+    /* buttons */
+    .btn-primary, .btn-secondary, .btn-gold, .btn-navy {
+      display: inline-block; padding: 0.9rem 2rem; border-radius: 8px;
+      text-decoration: none; font-weight: 700; transition: 0.2s;
+      border: 2px solid transparent; cursor: pointer;
+    }
+    .btn-primary { background: #D4A017; color: #0A1F44; border-color: #D4A017; }
+    .btn-primary:hover { background: #b8870e; border-color: #b8870e; }
+    .btn-secondary { background: transparent; color: #D4A017; border: 2px solid #D4A017; }
+    .btn-secondary:hover { background: #D4A017; color: #0A1F44; }
+    .btn-gold { background: #D4A017; color: #0A1F44; }
+    .btn-navy { background: #0A1F44; color: white; border-color: #0A1F44; }
+    .btn-navy:hover { background: #14387c; }
+
+    /* navigation + header */
+    .navbar { background: #0A1F44; padding: 1rem 0; position: sticky; top: 0; z-index: 100; }
+    .navbar .container { display: flex; justify-content: space-between; align-items: center; }
+    .logo a { color: white; font-size: 1.5rem; font-weight: 700; text-decoration: none; }
+    .logo span { color: #D4A017; }
+    .nav-links { display: flex; gap: 2rem; align-items: center; }
+    .nav-links a { color: #fff; text-decoration: none; font-weight: 500; }
+    .nav-links a:hover { color: #D4A017; }
+    .cta-nav { background: #D4A017; color: #0A1F44; padding: 0.5rem 1.5rem; border-radius: 8px; font-weight: 700; border: none; }
+    .cta-nav:hover { background: #b8870e; }
+
+    .section { padding: 4rem 0; }
+    .bg-light { background: #F8F9FA; }
+    .bg-navy { background: #0A1F44; color: white; }
+    .bg-navy h2 { color: white; }
+    .bg-gold { background: #D4A017; }
+    .authority-strip { background: #D4A017; padding: 0.75rem; text-align: center; font-weight: 700; color: #0A1F44; }
+
+    /* cards */
+    .grid-4, .grid-3, .grid-2 { display: grid; gap: 2rem; }
+    .grid-4 { grid-template-columns: repeat(4,1fr); }
+    .grid-3 { grid-template-columns: repeat(3,1fr); }
+    .grid-2 { grid-template-columns: repeat(2,1fr); }
+    .card, .testimonial-card, .blog-card, .portfolio-item, .faq-item, .service-detail {
+      background: white; border-radius: 8px; padding: 1.5rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    .testimonial-card { border-left: 6px solid #D4A017; }
+    .blog-card img { width: 100%; height: 200px; object-fit: cover; border-radius: 8px 8px 0 0; }
+    .blog-content { padding: 1rem 0; }
+    .footer { background: #0A1F44; color: #ddd; padding: 2rem 0; }
+    .footer .container { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+    .social a { color: white; margin-left: 1rem; font-size: 1.5rem; }
+    .social a:hover { color: #D4A017; }
+    input, select, textarea { width: 100%; padding: 1rem; border-radius: 8px; border: 1px solid #ccc; margin-bottom: 1rem; font-family: 'Inter'; }
+    .badge { background: #e9ecef; padding: 0.25rem 1rem; border-radius: 30px; display: inline-block; margin: 0.25rem; }
+    .service-icon { color: #D4A017; font-size: 2.5rem; margin-bottom: 1rem; }
+
+    /* page specific */
+    .hero-mini { background: #0A1F44; color: white; padding: 3rem 0; background-blend-mode: overlay; }
+    hr { margin: 2rem 0; border: 1px solid #eee; }
+
+    @media (max-width:800px) { .grid-4, .grid-3, .grid-2 { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <!-- ========== HEADER ========== -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo"><a href="index.html"><span>MULTIFAMILY</span> INVESTING CANADA™</a></div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="workshop.html">Workshop</a>
+        <a href="resources.html">Resources</a>
+        <a href="testimonials.html">Testimonials</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html?book=1" class="cta-nav">Get Financing</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HOME PAGE (index.html) ========== -->
+  <main id="main-home">
+    <!-- Hero -->
+    <section class="hero-mini" style="background-image: linear-gradient(rgba(10,31,68,0.8), rgba(10,31,68,0.8)), url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1200'); background-size: cover;">
+      <div class="container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center;">
+        <div>
+          <h1 style="color:white; font-size:3rem;">Financing Canada's Multifamily Future.</h1>
+          <p style="font-size:1.2rem; margin:1rem 0 2rem;">Pierre-Paul Turgeon provides institutional-grade mortgage advisory for apartment building investors. From CMHC‑insured loans to construction financing, we structure the capital for your next deal.</p>
+          <div style="display:flex; gap:1rem;">
+            <a href="contact.html?book=1" class="btn-primary"><i class="fas fa-handshake"></i> Get Financing</a>
+            <a href="workshop.html" class="btn-secondary">Join the Workshop</a>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </section>
+
+    <div class="authority-strip"><i class="fas fa-check-circle"></i> Former CMHC Underwriter  •  Apartment Owner‑Operator  •  15+ Years in Multifamily Finance</div>
+
+    <!-- Services preview (4) -->
+    <section class="section">
+      <div class="container">
+        <h2>Specialized Financing</h2>
+        <div class="grid-4">
+          <div class="card"><i class="fas fa-building service-icon"></i><h3>Conventional</h3><p>Rates for stabilized assets.</p><a href="services.html#conventional" style="color:#D4A017;">Learn →</a></div>
+          <div class="card"><i class="fas fa-bolt service-icon"></i><h3>Bridge</h3><p>Agile capital for value‑add.</p><a href="services.html#bridge" style="color:#D4A017;">Learn →</a></div>
+          <div class="card"><i class="fas fa-leaf service-icon"></i><h3>CMHC Insured</h3><p>Lower rates, longer terms.</p><a href="services.html#cmhc" style="color:#D4A017;">Learn →</a></div>
+          <div class="card"><i class="fas fa-hard-hat service-icon"></i><h3>Construction</h3><p>Ground‑up funding.</p><a href="services.html#construction" style="color:#D4A017;">Learn →</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video + YouTube -->
+    <section class="section bg-light">
+      <div class="container grid-2">
+        <div><h2>Beyond the Headlines</h2><p>Watch Pierre-Paul break down weekly multifamily data.</p><i class="fas fa-play-circle" style="color:#D4A017; font-size:2rem;"></i></div>
+        <div style="background:#0A1F44; border-radius:12px; padding:1rem;">
+          <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg" width="100%" style="border-radius:8px;" onclick="alert('YouTube playlist would open')" alt="yt">
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials preview -->
+    <section class="section">
+      <div class="container">
+        <h2>What Investors Say</h2>
+        <div class="grid-2">
+          <div class="testimonial-card">"Pierre-Paul’s CMHC background was the difference for our 72‑unit deal."<br>— Sarah Jenkins</div>
+          <div class="testimonial-card">"He financed my first 24‑unit building in Hamilton."<br>— Mark Campbell</div>
+        </div>
+        <div style="text-align:center; margin-top:2rem;"><a href="testimonials.html" class="btn-secondary">All stories</a></div>
+      </div>
+    </section>
+
+    <!-- Blog preview -->
+    <section class="section bg-light">
+      <div class="container">
+        <h2>Latest Blog</h2>
+        <div class="grid-3">
+          <div class="blog-card"><img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=400"><div class="blog-content"><span class="badge">CMHC</span><h3>CMHC rule changes</h3><a href="resources.html?post=1">Read</a></div></div>
+          <div class="blog-card"><img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=400"><div class="blog-content"><span class="badge">Market</span><h3>2026 cap rate outlook</h3><a href="resources.html?post=2">Read</a></div></div>
+          <div class="blog-card"><img src="https://images.unsplash.com/photo-1554469384-e58fac16e23a?w=400"><div class="blog-content"><span class="badge">Financing</span><h3>Bridge‑to‑CMHC case study</h3><a href="resources.html?post=3">Read</a></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Email capture -->
+    <section class="section bg-gold">
+      <div class="container" style="text-align:center;">
+        <h2 style="color:#0A1F44;">Get the Multifamily Insider Weekly</h2>
+        <form id="email-catch" style="max-width:500px; margin:2rem auto; display:flex; gap:1rem;" onsubmit="alert('Subscribed (demo)'); return false;">
+          <input type="text" placeholder="Name" required>
+          <input type="email" placeholder="Email" required>
+          <button class="btn-navy" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section bg-navy" style="text-align:center;">
+      <div class="container"><h2>Ready to finance your next deal?</h2><a href="contact.html" class="btn-primary">Book a Consultation</a></div>
+    </section>
+  </main>
+
+  <!-- ========== ABOUT PAGE (about.html) ========== -->
+  <section id="about" style="display:none;" data-page="about">
+    <div class="hero-mini"><div class="container"><h1 style="color:white;">Pierre-Paul Turgeon</h1></div></div>
+    <div class="section">
+      <div class="container grid-2">
+        <div><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600" style="width:100%; border-radius:12px;"></div>
+        <div><h2>From CMHC underwriter to owner‑operator</h2><p>I spent years underwriting multifamily at CMHC. Now I own 230+ units and broker deals across Canada. Licensed in ON, QC, AB.</p><p><i class="fas fa-check-circle" style="color:#D4A017;"></i> Former CMHC underwriter</p><p><i class="fas fa-check-circle" style="color:#D4A017;"></i> Apartment owner since 2012</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES PAGE (services.html) ========== -->
+  <section id="services-page" style="display:none;" data-page="services">
+    <div class="hero-mini"><div class="container"><h1 style="color:white;">Mortgage Brokerage Services</h1></div></div>
+    <div class="section">
+      <div class="container">
+        <div class="grid-2" style="margin-bottom:2rem;" id="conventional">
+          <div class="service-detail"><i class="fas fa-building service-icon"></i><h3>Conventional Financing</h3><p>Up to 75% LTV, stabilized assets. Ideal for core acquisitions.</p></div>
+          <div class="service-detail" id="bridge"><i class="fas fa-bolt service-icon"></i><h3>Bridge Financing</h3><p>Short-term, flexible for value-add and time-sensitive deals.</p></div>
+          <div class="service-detail" id="cmhc"><i class="fas fa-leaf service-icon"></i><h3>CMHC Insured</h3><p>Up to 50-year amortization, low rates. Former underwriter advantage.</p></div>
+          <div class="service-detail" id="construction"><i class="fas fa-hard-hat service-icon"></i><h3>Construction Financing</h3><p>Draw mortgages for ground-up development.</p></div>
+        </div>
+        <h3>Process</h3>
+        <div class="grid-4" style="margin:2rem 0;">
+          <div class="card">1. Discovery Call</div><div class="card">2. Term sheet</div><div class="card">3. Lender placement</div><div class="card">4. Closing</div>
+        </div>
+        <div class="faq-item"><span class="faq-question">What deal size?</span> $1M to $50M+</div>
+        <a href="contact.html" class="btn-primary">Apply for financing</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO PAGE (portfolio.html) ========== -->
+  <section id="portfolio-page" style="display:none;" data-page="portfolio">
+    <div class="hero-mini"><div class="container"><h1 style="color:white;">Pierre‑Paul’s Portfolio</h1></div></div>
+    <div class="section">
+      <div class="container">
+        <div class="grid-3">
+          <div class="portfolio-item"><span class="badge">48 units</span><span class="badge">Moncton</span><h3>The Somerset</h3><p>Value‑add, refinanced with CMHC.</p></div>
+          <div class="portfolio-item"><span class="badge">36 units</span><span class="badge">Edmonton</span><h3>Oakridge Gardens</h3><p>Stabilized, 10‑year term.</p></div>
+          <div class="portfolio-item"><span class="badge">64 units</span><span class="badge">Kingston</span><h3>Cedar Pointe</h3><p>Renovation in progress.</p></div>
+          <div class="portfolio-item"><span class="badge">82 units</span><span class="badge">Trois-Rivières</span><h3>Place du Marché</h3><p>High‑rise, 35‑year CMHC.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WORKSHOP PAGE (workshop.html) ========== -->
+  <section id="workshop-page" style="display:none;" data-page="workshop">
+    <div class="hero-mini"><div class="container"><h1 style="color:white;">Canadian Multifamily Investing Blueprint</h1></div></div>
+    <div class="section">
+      <div class="container grid-2">
+        <div><p style="font-size:1.3rem;">Live virtual workshop: source, analyze, finance your first (or next) apartment deal.</p><ul><li><i class="fas fa-check" style="color:#D4A017;"></i> Underwriting secrets</li><li><i class="fas fa-check" style="color:#D4A017;"></i> CMHC masterclass</li><li><i class="fas fa-check" style="color:#D4A017;"></i> Raising capital</li></ul><p><strong>Next: April 25–26</strong></p><span class="badge">$497 CAD</span><button class="btn-primary" onclick="alert('Stripe demo: redirect to checkout')"><i class="fab fa-stripe"></i> Enroll</button></div>
+        <div><img src="https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?w=600" style="border-radius:12px;"></div>
+      </div>
+      <hr>
+      <div class="container"><h3>FAQ</h3><div class="grid-2"><div class="faq-item"><span class="faq-question">Prerequisites?</span> None, beginner friendly.</div><div class="faq-item"><span class="faq-question">Refund?</span> 7‑day full refund.</div></div></div>
+    </div>
+  </section>
+
+  <!-- ========== RESOURCES / BLOG PAGE (resources.html) ========== -->
+  <section id="resources-page" style="display:none;" data-page="resources">
+    <div class="hero-mini"><div class="container"><h1 style="color:white;">Insights & Updates</h1></div></div>
+    <div class="section">
+      <div class="container">
+        <div class="grid-3">
+          <div class="blog-card"><img src="https://images.unsplash.com/photo-1560520653-9e0e4c89eb11?w=400"><div class="blog-content"><h3>CMHC rule changes</h3><p>March 8, 2026</p><a href="#">Read</a></div></div>
+          <div class="blog-card"><img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=400"><div class="blog-content"><h3>2026 outlook</h3><p>March 1, 2026</p><a href="#">Read</a></div></div>
+          <div class="blog-card"><img src="https://images.unsplash.com/photo-1554469384-e58fac16e23a?w=400"><div class="blog-content"><h3>Bridge financing case study</h3><p>Feb 22, 2026</p><a href="#">Read</a></div></div>
+        </div>
+        <!-- YouTube feed dummy -->
+        <div style="margin-top:3rem;"><h3>Latest videos</h3><div style="background:#0A1F44; padding:2rem; border-radius:12px; color:white; text-align:center;"><i class="fab fa-youtube" style="color:#D4A017; font-size:3rem;"></i> YouTube playlist embedded</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS PAGE (testimonials.html) ========== -->
+  <section id="testimonials-page" style="display:none;" data-page="testimonials">
+    <div class="hero-mini"><div class="container"><h1 style="color:white;">Success stories</h1></div></div>
+    <div class="section">
+      <div class="container grid-2">
+        <div class="testimonial-card">"Pierre-Paul arranged CMHC for our 82‑unit acquisition."<br>— Groupe Bélanger</div>
+        <div class="testimonial-card">"Workshop gave me confidence to buy my first 12‑unit."<br>— Nina Sharma</div>
+        <div class="testimonial-card">"Flawless bridge-to-perm on a 36‑door in Edmonton."<br>— Mark Campbell</div>
+        <div class="testimonial-card">"He's a partner, not just a broker."<br>— Sarah Jenkins</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT PAGE (contact.html) with Calendly / form ========== -->
+  <section id="contact-page" style="display:none;" data-page="contact">
+    <div class="hero-mini"><div class="container"><h1 style="color:white;">Start a conversation</h1></div></div>
+    <div class="section">
+      <div class="container grid-2">
+        <div>
+          <form onsubmit="alert('Inquiry sent (demo)'); return false;">
+            <select required><option>Inquiry type</option><option>Mortgage Financing</option><option>Workshop</option><option>Speaking</option><option>Other</option></select>
+            <input type="text" placeholder="Full name" required>
+            <input type="email" placeholder="Email" required>
+            <textarea rows="4" placeholder="Your message"></textarea>
+            <button type="submit" class="btn-primary">Send</button>
+          </form>
+        </div>
+        <div style="background:#F0F0F0; border-radius:12px; padding:2rem; text-align:center;">
+          <i class="fas fa-calendar-check" style="font-size:3rem; color:#0A1F44;"></i>
+          <h3>Discovery call</h3>
+          <button class="btn-secondary" onclick="alert('Calendly demo opens')">Book via Calendly</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER (common) -->
+  <footer class="footer">
+    <div class="container">
+      <div>© 2026 Matterhorn Real Estate Investments Ltd. — Multifamily Investing Canada™</div>
+      <div class="social"><a href="#"><i class="fab fa-linkedin"></i></a><a href="#"><i class="fab fa-youtube"></i></a><a href="#"><i class="fab fa-instagram"></i></a></div>
+    </div>
+  </footer>
+
+  <!-- simple router to show correct page based on URL, fully functional internal links -->
+  <script>
+    (function() {
+      const pages = ['index', 'about', 'services', 'portfolio', 'workshop', 'resources', 'testimonials', 'contact'];
+      let hash = window.location.pathname.split('/').pop().replace('.html','') || 'index';
+      if (!pages.includes(hash)) hash = 'index';
+
+      // hide all page sections
+      document.querySelectorAll('section[id], main[id]').forEach(el => el.style.display = 'none');
+      // show main home if index
+      if (hash === 'index') {
+        document.getElementById('main-home').style.display = 'block';
+      } else {
+        const pageSec = document.getElementById(hash+'-page') || document.getElementById(hash);
+        if (pageSec) pageSec.style.display = 'block';
+        else document.getElementById('main-home').style.display = 'block';
+      }
+
+      // make all internal links work without reload
+      document.querySelectorAll('a').forEach(link => {
+        const href = link.getAttribute('href');
+        if (href && !href.startsWith('http') && !href.startsWith('#') && !href.startsWith('javascript')) {
+          link.addEventListener('click', function(e) {
+            e.preventDefault();
+            let targetPage = href.split('.html')[0].split('/').pop() || 'index';
+            if (targetPage === 'index' || targetPage === '' || targetPage === 'home') targetPage = 'index';
+            if (targetPage.includes('?')) targetPage = targetPage.split('?')[0];
+            if (!pages.includes(targetPage)) targetPage = 'index';
+            // update URL
+            window.history.pushState({}, '', targetPage + '.html');
+            // hide all
+            document.querySelectorAll('section[id], main[id]').forEach(el => el.style.display = 'none');
+            if (targetPage === 'index') {
+              document.getElementById('main-home').style.display = 'block';
+            } else {
+              const sec = document.getElementById(targetPage+'-page') || document.getElementById(targetPage);
+              if (sec) sec.style.display = 'block'; else document.getElementById('main-home').style.display = 'block';
+            }
+            window.scrollTo(0,0);
+          });
+        }
+      });
+
+      // handle Calendly / Stripe buttons from contact page
+      document.querySelectorAll('[onclick*="alert"]').forEach(btn => {
+        if (!btn.hasAttribute('data-listener')) {
+          btn.setAttribute('data-listener','true');
+        }
+      });
+    })();
+  </script>
+
+  <!-- dummy integration indicators -->
+  <div style="display:none;">Stripe, Calendly, YouTube, ActiveCampaign ready (dummy)</div>
+</body>
+</html>
